@@ -1,0 +1,100 @@
+FONOTECA EN TU RADIO ANDROID (pantalla del coche)
+=================================================
+
+La app se instala en la radio como una app más: icono propio, pantalla
+completa y funciona sin conexión una vez que las canciones están dentro.
+Está preparada para la pantalla horizontal de la radio (se ve como una
+columna centrada). No hace falta Google Play ni cuenta de Google en la
+radio: se instala desde el navegador.
+
+QUÉ NECESITAS
+  - La app ya publicada en tu dirección https://TU-USUARIO.github.io/fonoteca
+  - Internet en la radio SOLO para instalarla y para traer canciones la
+    primera vez: en el coche suena sin conexión.
+  - La forma más fácil de darle internet a la radio: el punto de acceso
+    (hotspot) de tu propio teléfono, conectado desde los ajustes de la radio.
+
+INSTALAR (10 minutos, una sola vez)
+  1. Conecta la radio al hotspot del teléfono (Ajustes > Wi-Fi de la radio).
+  2. Abre el navegador de la radio (Chrome o el que traiga) y entra a tu
+     dirección https://TU-USUARIO.github.io/fonoteca
+  3. Instálala:
+     - Si aparece el aviso «Instalar aplicación» (o un botón «Instalar»
+       en un recuadro naranja de la propia app), tócalo y listo.
+     - Si no aparece: toca el menú ⋮ del navegador y elige «Instalar
+       aplicación» o «Añadir a pantalla de inicio».
+  4. IMPORTANTE: abre SIEMPRE la app desde su icono nuevo en la pantalla
+     de la radio, nunca desde el navegador. Así abre a pantalla completa,
+     guarda tus canciones y funciona sin conexión.
+  5. Prueba con la radio girada a horizontal: la app se adapta sola.
+
+LLENAR LA RADIO DE MÚSICA (elige un camino)
+
+  CAMINO A · SIN COMPUTADORA, CON TU CUENTA DE GOOGLE (el más cómodo)
+    1. En tu teléfono: instala la app, añade tus canciones y sincroniza
+       con tu cuenta de Gmail (pestaña «Conectar» > «Conectar con mi
+       correo»). Ver LEEME.txt secciones 3 y 5.
+    2. En la radio: abre la app > pestaña «Conectar» (abajo a la derecha) >
+       «Conectar con mi correo» > pega el MISMO ID de cliente si lo pide >
+       inicia sesión con la MISMA cuenta > las canciones bajan solas a la
+       radio. (Necesita internet solo mientras bajan; usa el hotspot.)
+
+  CAMINO A2 · POR BLUETOOTH DEL TELÉFONO A LA RADIO (sin internet)
+    1. En el teléfono: pestaña «Conectar» > «Compartir canciones» > botón
+       de compartir en la canción > elige «Bluetooth» en el panel de envío
+       y selecciona tu radio (emparejada desde los ajustes Bluetooth).
+    2. En la radio: acepta el archivo entrante (queda en su carpeta de
+       descargas/Bluetooth) > en la app: «Conectar» > «Añadir archivos
+       recibidos» > elige el archivo. Ya suena sin conexión.
+    Nota: algunos autos no reciben archivos por Bluetooth (solo llamadas/
+    música); si es tu caso usa el camino A o C.
+
+  CAMINO A3 · CON UNA MEMORIA USB O TARJETA (sin internet ni cuenta)
+    1. Pasa MP3 a la memoria desde cualquier aparato y conéctala a la radio.
+    2. En la radio: «Conectar» > «Importar desde USB o tarjeta» > entra en
+       la memoria en el selector > elige los MP3. Se copian a la app y
+       suenan sin conexión.
+    3. Para llevar canciones DE la radio a la memoria: «Conectar» >
+       «Compartir canciones» > botón de descarga en la canción > se baja a
+       Descargas y la mueves a la memoria con la app Archivos de la radio.
+
+  CAMINO B · DESCARGAR DENTRO DE LA RADIO (necesita computadora)
+    1. Ponte en casa: conecta la radio y la computadora a la MISMA red
+       Wi-Fi (el hotspot del teléfono sirve).
+    2. Abre el motor en la computadora (carpeta fonoteca-motor,
+       LEEME.txt) y enlaza la radio como si fuera un teléfono más:
+       píldora «Motor» > clave, o la dirección http://IP:8765.
+    3. Descarga de YouTube/Spotify desde la app abierta EN LA RADIO:
+       las canciones quedan guardadas en la propia radio.
+
+  CAMINO C · TUS PROPIOS MP3
+    1. Copia tus MP3 al almacenamiento de la radio (por USB, como cualquier
+       archivo).
+    2. En la app: «Añadir» > selecciona esos archivos. Se copian dentro
+       de la app y suenan sin conexión.
+
+EN EL COCHE
+  - Todo lo descargado suena sin internet: playlist en la pestaña
+    Playlists, «Aleatorio», y control de volumen con los botones del volante
+    si la radio los deja usar por app abierta.
+  - Prepara la playlist o el modo aleatorio ANTES de arrancar; por
+    seguridad, no toques la pantalla mientras conduces.
+  - Si la radio tiene poco almacenamiento, no descargues cientos de
+    canciones: revisa el espacio que muestra la app (arriba en Canciones).
+
+PROBLEMAS FRECUENTES
+  - No aparece «Instalar» en el menú: usa «Añadir a pantalla de inicio».
+    Funciona igual: icono + pantalla completa.
+  - La radio no tiene navegador (o es muy básico): el camino A sigue
+    posible si su navegador admite páginas modernas; si no, instala
+    Chrome en la radio desde su tienda de apps si la tiene.
+  - «Añadir» no abre archivos: algunos navegadores de radio piden permiso
+    de almacenamiento al navegador la primera vez. Concede el permiso.
+  - Error al iniciar sesión con Google (CAMINO A, paso 2): cierra y abre
+    la app y prueba de nuevo; revisa que el ID de cliente esté completo,
+    sin comillas ni espacios, y que el hotspot dé internet.
+  - Se borró todo al reiniciar: la radio apaga el navegador forzando
+    «navegación privada». Abre la app desde el icono (no desde el
+    navegador) y, si el navegador lo ofrece, desactiva el modo privado.
+  - Sin conexión en el coche y no abre: ciérrala y ábrela desde el ICONO;
+    abierta desde el navegador sí necesita internet la primera vez.

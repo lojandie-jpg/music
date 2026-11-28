@@ -1,0 +1,154 @@
+FONOTECA - cómo ponerla en tu teléfono (Android e iPhone)
+=========================================================
+
+La app son estos archivos. Para instalarla en el teléfono tienen que estar
+publicados en una dirección https (requisito de iOS y de Android para que
+funcione sin conexión). GitHub Pages lo hace gratis y sin fecha de caducidad.
+
+1. PUBLICAR (una sola vez, desde la computadora)
+   a. Entra a github.com y crea una cuenta gratuita (o usa la tuya).
+   b. Crea un repositorio nuevo, público, llamado: fonoteca
+   c. En el repositorio: "Add file" > "Upload files". Arrastra TODOS los
+      archivos de esta carpeta (index.html, sw.js, manifest.webmanifest,
+      peerjs.min.js, LICENSE.peerjs, los icon-*.png y los dos
+      icon-maskable-*.png) y pulsa "Commit changes".
+   d. Ve a Settings > Pages. En "Branch" elige "main" y carpeta "/ (root)".
+      Guarda. En uno o dos minutos tu app estará en:
+      https://TU-USUARIO.github.io/fonoteca/
+
+2. INSTALAR
+   - En ANDROID (Chrome): abre esa dirección, toca el menú ⋮ y elige
+     «Instalar aplicación» (o «Añadir a pantalla de inicio»). La app se
+     instala como una app más, con su icono, pantalla propia y sin barra
+     del navegador. Desde el icono instalado ya funciona sin conexión.
+   - En IPHONE (Safari): abre la dirección, toca Compartir > «Añadir a
+     pantalla de inicio» y abre la app desde el icono nuevo.
+   - En una RADIO ANDROID de coche: sigue la guía LEEME-RADIO-ANDROID.txt
+     (la app ya se adapta a la pantalla horizontal).
+   - Importa la música SIEMPRE desde el icono instalado, no desde la
+     pestaña del navegador: son almacenes distintos.
+
+3. USAR
+   - "Añadir": elige archivos de audio desde la app Archivos (MP3, M4A,
+     WAV, FLAC...). Se copian dentro de la app y suenan sin conexión.
+   - CARPETAS (pestaña Canciones): «Carpeta» crea una; el menú «⋯» de cada
+     canción tiene «Mover a carpeta». Al descargar una playlist o pulsar
+     «Descargar todas», las canciones entran solas en una carpeta con el
+     nombre de la lista; al descargar una canción suelta, la app pregunta
+     en qué carpeta guardarla. La fila «Favoritas» guarda lo que marques
+     con corazón. «Ordenar» reordena por título, artista o recientes.
+   - REPRODUCTOR (toca la canción sonando para abrirlo): además de
+     aleatorio y repetir, abajo tienes corazón de favoritas, COLA de
+     reproducción (reordena o quita lo que va a sonar), TEMPORIZADOR para
+     dormir (15/30/60 min o al terminar la canción), VELOCIDAD (0.5× a 2×),
+     ECUALIZADOR (graves/medios/agudos con ajustes listos), LETRAS (busca
+     la letra de lo que suena) y COMPARTIR (manda el archivo a WhatsApp,
+     Telegram o donde quieras, en Android).
+   - TEMA: en la píldora del motor → Ajustes → «Cambiar» alterna entre
+     claro, oscuro y automático (sigue el del sistema).
+   - Descubrir: música libre cuando TÚ la busques (Internet Archive y tus
+     sitios). Ya no trae ningún listado precargado: la pestaña se ve vacía
+     hasta que escribes algo arriba y tocas buscar.
+   - CONECTAR (pestaña nueva, abajo): todo lo de pasar música entre aparatos
+     en un solo lugar, fácil de encontrar:
+     · «Tu correo (Gmail)»: conecta tu cuenta, sincroniza ahora, cambia el
+       ID de cliente o sal (lo mismo que había en la píldora del motor,
+       pero con su pestaña propia para que nunca se pierda).
+     · «Compartir canciones»: busca la canción y toca el botón de compartir;
+       se abre el panel de envío del teléfono donde eliges Bluetooth, Gmail,
+       WhatsApp o la app que quieras (en iPhone: AirDrop y tus apps).
+     · «Recibir canciones»: «Añadir archivos recibidos» importa MP3 que te
+       hayan mandado por Bluetooth, WhatsApp o Gmail (guárdalos primero en
+       el teléfono y luego impórtalos).
+     · «USB o tarjeta (extraíble)»: «Importar desde USB o tarjeta» abre el
+       selector del sistema — ahí entra tu memoria, elige los MP3 y se
+       copian a la app. Para exportar usa el botón de descarga (flecha) que
+       aparece junto a cada canción en «Compartir»: en computadora eliges
+       la carpeta de la USB en el cuadro de guardar; en el teléfono el
+       archivo cae en Descargas y lo mueves a la memoria con la app
+       Archivos.
+     · Si un ID de cliente queda mal pegado, la app ya no se queda
+       atascada: avisa y vuelve a pedir el ID hasta que lo corrijas
+       (botón «Ingresar el ID nuevamente»), y no guarda IDs con formato
+       inválido.
+     · Saber si estás conectado: en «Conectar» el encabezado muestra una
+       píldora — tu correo con punto verde si la cuenta está conectada,
+       «Sincronizando…» mientras copia, «Sin conectar» con punto rojo si
+       falló, o «Sin cuenta» si aún no has entrado. La pestaña Conectar de
+       la barra inferior lleva además un punto verde/rojo con el estado.
+
+4. DESCARGAR DE YOUTUBE Y SPOTIFY (necesita el motor)
+   - Las canciones de YouTube y Spotify las descarga un pequeño programa
+     («motor») que abres en tu computadora con los archivos de la carpeta
+     fonoteca-motor. Es necesario porque ni el teléfono ni una página web
+     pueden hacerlo por sí solos. Ver LEEME.txt de esa carpeta.
+   - YouTube: busca canciones o playlists, o pega un enlace con
+     «Compartir → Copiar enlace». Toca una canción para descargarla;
+     entra a una playlist para bajarla entera o «Como playlist».
+   - Spotify: pega el enlace de una canción, álbum, playlist pública o
+     artista. Spotify protege su audio, así que el motor consigue cada
+     canción en YouTube emparejándola por título, artista y duración y
+     la guarda como MP3 con los datos de Spotify. Las playlists privadas
+     y «Tus me gusta» no se pueden abrir desde fuera.
+   - Las descargas llegan solas a tu biblioteca y a la playlist si usaste
+     «Como playlist». Se pueden reproducir y compartir con cualquier app.
+   - La píldora «Motor» muestra el estado, la cola de descargas y permite
+     cancelar o desenlazar. Las canciones que ya estaban terminadas en el
+     motor antes de abrir la app no se añaden solas otra vez.
+
+5. TU CUENTA DE GOOGLE (pasar la música de un teléfono a otro)
+   Con una cuenta de Gmail, la app guarda una copia de tu música en TU
+   PROPIO Google Drive (en una carpeta privada «appDataFolder» que solo
+   esta app puede ver). Al iniciar sesión en otro teléfono con la misma
+   cuenta, esa copia se baja y se une a la biblioteca local: canciones,
+   carpetas, favoritas y playlists. Nada se borra nunca: la unión es
+   siempre «todo lo de aquí + todo lo de la nube».
+   ¿Y «solo con el correo»? Google no lo permite: ninguna app puede usar
+   tu Drive entrando únicamente con el correo; siempre necesita ese
+   permiso «ID de cliente». El correo es la cuenta con la que ENTRAS;
+   el ID se crea UNA vez (gratis) y sirve para todos tus aparatos.
+   Preparación (una sola vez, ~5 minutos):
+   a. Entra a console.cloud.google.com con tu cuenta de Gmail.
+   b. Arriba a la izquierda: crea un «Proyecto» (cualquier nombre, p. ej.
+      "Fonoteca"). No cuesta nada.
+   c. Menú ≡ > «APIs y servicios» > «Pantalla de consentimiento OAuth»:
+      tipo «Externo», rellena solo el nombre de la app y tu email; en
+      «Usuarios de prueba» añade tu propia cuenta de Gmail. Guarda.
+   d. «APIs y servicios» > «Biblioteca»: busca «Google Drive API» y dale
+      a «Habilitar».
+   e. «APIs y servicios» > «Credenciales» > «Crear credenciales» > «ID de
+      cliente de OAuth» > tipo «Aplicación web». En «Orígenes JavaScript
+      autorizados» añade: https://TU-USUARIO.github.io
+      (el mismo dominio donde publicaste la app, SIN la ruta final).
+      Pulsa «Crear» y copia el «ID de cliente» (termina en
+      .apps.googleusercontent.com).
+   f. En la app: pestaña «Conectar» → «Conectar con mi correo» → si no
+      has guardado el ID te lo pide: pégalo ahí → «Iniciar sesión» →
+      entra con tu Gmail y dale permiso. La primera sincronización sube
+      tu música sola. (También sigue disponible en la píldora del motor
+      → Cuenta de Google.)
+   En el otro teléfono: instala la app, repite f. con el MISMO ID de
+   cliente y la MISMA cuenta, y tus canciones (y carpetas y playlists)
+   llegan solas. Cada canción sube y baja como archivo MP3/M4A original.
+   Notas:
+   - La copia cuenta contra el espacio de TU Google (15 GB gratis: unos
+     3.000 MP3 de calidad normal). Nada se sube a otros servidores.
+   - Sin internet la app sigue sonando igual; la sincronización se hace
+     solo cuando hay conexión y la lanzas tú («Sincronizar ahora») o al
+     abrir la app con la sesión ya iniciada.
+   - Si un día cambia el dominio de la app, solo hay que añadir el origen
+     nuevo en el mismo ID de cliente.
+   - Si al tocar «Iniciar sesión» sale un error de Google: cierra y abre
+     la app y prueba otra vez. Revisa que el ID pegado esté COMPLETO, sin
+     comillas ni espacios (termina en .apps.googleusercontent.com), que el
+     origen https://TU-USUARIO.github.io esté en «Orígenes JavaScript
+     autorizados» de ese ID, y que no estés en modo privado.
+
+IMPORTANTE
+   - Conserva tus archivos originales. Si desinstalas la app o borras sus
+     datos, iOS/Android borran la música guardada dentro (la copia de tu
+     Google Drive te la recupera: por eso conviene conectar tu cuenta).
+   - La música vive en tu teléfono y en TU Drive; no se sube a ningún
+     otro servidor. Lo publicado en GitHub es únicamente el programa.
+   - Respeta los derechos de autor: descarga música con licencia libre o
+     que tengas derecho a usar.
